@@ -73,11 +73,11 @@
 <ul style="line-height: 1.8;">
   <li><strong>Building autonomous agents</strong> so they can take over the boring tasks (and maybe the world someday)</li>
   <li><strong>Deploying production AI systems at Debales</strong> — real clients, real stakes, way less room for "oops, wrong API key"</li>
-  <li><strong>Building Warden</strong> — a pre-action authorization layer for AI agents, because right now the average 
+  <li><strong>Building Chaperone</strong> — a pre-action authorization layer for AI agents, because right now the average 
   agent fails ~57% of multi-step tasks and nobody's stopping it *before* it does something dumb with 
   your production database</li>
   <li><strong>Building real-time voice AI systems</strong> — (LiveKit, Deepgram, Cartesia) — teaching machines to pick up the phone so I don't have to</li>
-  <li><strong>Working on an autonomous stock trading environment</strong> — teaching AI to lose money faster than I can</li>
+  <!-- <li><strong>Working on an autonomous stock trading environment</strong> — teaching AI to lose money faster than I can</li> -->
   <li><strong>Crafting AI workflows</strong> that pretend to understand what I actually want</li>
   <li><strong>Fine-tuning LLMs</strong> — because the base model clearly didn't get my sarcasm</li>
   <!-- <li><strong>Using MCP and RAG</strong> to confuse both machines and humans alike</li> -->
